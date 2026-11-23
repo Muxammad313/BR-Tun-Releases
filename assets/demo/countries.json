@@ -1,0 +1,473 @@
+[
+  {
+    "id": "nl",
+    "name": "Нидерланды",
+    "native": "Nederland",
+    "region": "EUROPE",
+    "flag": "<image href=\"assets/flags/nl.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>",
+    "cities": [
+      [
+        "Амстердам",
+        "AMS",
+        "Каналы, узкие фасады и простор для новых идей."
+      ],
+      [
+        "Роттердам",
+        "RTM",
+        "Смелая архитектура. Свежий взгляд на привычное."
+      ],
+      [
+        "Гаага",
+        "HAG",
+        "Море рядом. Мир — ещё ближе."
+      ]
+    ]
+  },
+  {
+    "id": "de",
+    "name": "Германия",
+    "native": "Deutschland",
+    "region": "EUROPE",
+    "flag": "<image href=\"assets/flags/de.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>",
+    "cities": [
+      [
+        "Берлин",
+        "BER",
+        "Место, где у каждой идеи есть продолжение."
+      ],
+      [
+        "Франкфурт",
+        "FRA",
+        "Высокие линии большого города."
+      ],
+      [
+        "Мюнхен",
+        "MUC",
+        "Современный ритм и спокойные горизонты."
+      ]
+    ]
+  },
+  {
+    "id": "fi",
+    "name": "Финляндия",
+    "native": "Suomi",
+    "region": "EUROPE",
+    "flag": "<image href=\"assets/flags/fi.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>",
+    "cities": [
+      [
+        "Хельсинки",
+        "HEL",
+        "Северный свет и чистота простых линий."
+      ],
+      [
+        "Эспоо",
+        "ESP",
+        "Больше пространства для твоих идей."
+      ]
+    ]
+  },
+  {
+    "id": "fr",
+    "name": "Франция",
+    "native": "France",
+    "region": "EUROPE",
+    "flag": "<image href=\"assets/flags/fr.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>",
+    "cities": [
+      [
+        "Париж",
+        "PAR",
+        "Город, который вдохновляет смотреть иначе."
+      ],
+      [
+        "Марсель",
+        "MRS",
+        "Южный свет и открытый горизонт."
+      ],
+      [
+        "Лион",
+        "LYS",
+        "Своя история. Твой новый маршрут."
+      ]
+    ]
+  },
+  {
+    "id": "jp",
+    "name": "Япония",
+    "native": "日本 / Nihon",
+    "region": "ASIA",
+    "flag": "<image href=\"assets/flags/jp.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>",
+    "cities": [
+      [
+        "Токио",
+        "TYO",
+        "Будущее встречается с твоим настоящим."
+      ],
+      [
+        "Киото",
+        "KYO",
+        "Красота в деталях. Спокойствие в ритме."
+      ],
+      [
+        "Осака",
+        "OSA",
+        "Замок, большой город и новый взгляд на Японию."
+      ]
+    ]
+  },
+  {
+    "id": "kr",
+    "name": "Южная Корея",
+    "native": "대한민국 / Hanguk",
+    "region": "ASIA",
+    "flag": "<image href=\"assets/flags/kr.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>",
+    "cities": [
+      [
+        "Сеул",
+        "SEL",
+        "Дворцы и новые горизонты большого города."
+      ],
+      [
+        "Инчхон",
+        "ICN",
+        "Свет небоскрёбов над водой Сонгдо."
+      ],
+      [
+        "Пусан",
+        "PUS",
+        "Морской ветер и огни Хэундэ."
+      ]
+    ]
+  },
+  {
+    "id": "ch",
+    "name": "Швейцария",
+    "native": "Schweiz",
+    "region": "EUROPE",
+    "flag": "<image href=\"assets/flags/ch.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>",
+    "cities": [
+      [
+        "Цюрих",
+        "ZRH",
+        "Тихая вода и точные линии."
+      ],
+      [
+        "Базель",
+        "BSL",
+        "На пересечении культур и новых направлений."
+      ],
+      [
+        "Женева",
+        "GVA",
+        "Свет озера и простор между Альпами."
+      ]
+    ]
+  },
+  {
+    "id": "us",
+    "name": "США",
+    "native": "United States",
+    "region": "AMERICAS",
+    "cities": [
+      [
+        "Нью-Йорк",
+        "NYC",
+        "Нью-Йорк. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Сан-Франциско",
+        "SFO",
+        "Сан-Франциско. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/us.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "gb",
+    "name": "Великобритания",
+    "native": "United Kingdom",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Лондон",
+        "LON",
+        "Лондон. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Эдинбург",
+        "EDI",
+        "Эдинбург. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/gb.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "ca",
+    "name": "Канада",
+    "native": "Canada",
+    "region": "AMERICAS",
+    "cities": [
+      [
+        "Торонто",
+        "TOR",
+        "Торонто. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Ванкувер",
+        "VAN",
+        "Ванкувер. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/ca.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "es",
+    "name": "Испания",
+    "native": "España",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Мадрид",
+        "MAD",
+        "Мадрид. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Барселона",
+        "BCN",
+        "Барселона. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/es.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "it",
+    "name": "Италия",
+    "native": "Italia",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Рим",
+        "ROM",
+        "Рим. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Милан",
+        "MIL",
+        "Милан. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/it.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "se",
+    "name": "Швеция",
+    "native": "Sverige",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Стокгольм",
+        "STO",
+        "Стокгольм. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Гётеборг",
+        "GOT",
+        "Гётеборг. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/se.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "no",
+    "name": "Норвегия",
+    "native": "Norge",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Осло",
+        "OSL",
+        "Осло. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Берген",
+        "BGO",
+        "Берген. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/no.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "pl",
+    "name": "Польша",
+    "native": "Polska",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Варшава",
+        "WAW",
+        "Варшава. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Краков",
+        "KRK",
+        "Краков. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/pl.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "ee",
+    "name": "Эстония",
+    "native": "Eesti",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Таллин",
+        "TLL",
+        "Таллин. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/ee.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "tr",
+    "name": "Турция",
+    "native": "Türkiye",
+    "region": "EUROPE / ASIA",
+    "cities": [
+      [
+        "Стамбул",
+        "IST",
+        "Стамбул. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Анкара",
+        "ANK",
+        "Анкара. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/tr.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "ae",
+    "name": "ОАЭ",
+    "native": "الإمارات",
+    "region": "ASIA",
+    "cities": [
+      [
+        "Абу-Даби",
+        "AUH",
+        "Абу-Даби. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/ae.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "au",
+    "name": "Австралия",
+    "native": "Australia",
+    "region": "OCEANIA",
+    "cities": [
+      [
+        "Сидней",
+        "SYD",
+        "Сидней. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Мельбурн",
+        "MEL",
+        "Мельбурн. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/au.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "br",
+    "name": "Бразилия",
+    "native": "Brasil",
+    "region": "AMERICAS",
+    "cities": [
+      [
+        "Рио-де-Жанейро",
+        "RIO",
+        "Рио-де-Жанейро. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Сан-Паулу",
+        "SAO",
+        "Сан-Паулу. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/br.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "pt",
+    "name": "Португалия",
+    "native": "Portugal",
+    "region": "EUROPE",
+    "cities": [
+      [
+        "Лиссабон",
+        "LIS",
+        "Лиссабон. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/pt.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "in",
+    "name": "Индия",
+    "native": "भारत / India",
+    "region": "ASIA",
+    "cities": [
+      [
+        "Мумбаи",
+        "BOM",
+        "Мумбаи. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Нью-Дели",
+        "DEL",
+        "Нью-Дели. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/in.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "id",
+    "name": "Индонезия",
+    "native": "Indonesia",
+    "region": "ASIA",
+    "cities": [
+      [
+        "Джакарта",
+        "CGK",
+        "Джакарта. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Денпасар",
+        "DPS",
+        "Денпасар. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/id.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  },
+  {
+    "id": "kz",
+    "name": "Казахстан",
+    "native": "Қазақстан",
+    "region": "ASIA",
+    "cities": [
+      [
+        "Алматы",
+        "ALA",
+        "Алматы. Архитектура, свет и новый маршрут."
+      ],
+      [
+        "Астана",
+        "NQZ",
+        "Астана. Архитектура, свет и новый маршрут."
+      ]
+    ],
+    "flag": "<image href=\"assets/flags/kz.svg\" width=\"60\" height=\"40\" preserveAspectRatio=\"none\"/>"
+  }
+]

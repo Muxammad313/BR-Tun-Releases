@@ -1,0 +1,43 @@
+name: brovpn
+description: BR Tun — клиент VPN-подписок с реальными ядрами Android и Windows.
+publish_to: "none"
+version: 0.7.4+15
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^10.3.4
+  cryptography: ^2.9.0
+  webview_flutter: ^4.14.1
+  web: ^1.1.1
+  flutter_svg: ^2.2.0
+  qr_flutter: ^4.1.0
+  yaml: ^3.1.3
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  http: ^1.2.2
+  flutter_v2ray:
+    path: vendor/flutter_v2ray
+  url_launcher: ^6.3.0
+  mobile_scanner: ^5.2.3
+  file_picker: ^8.1.2
+  package_info_plus: ^8.0.2
+  permission_handler: ^11.3.1
+  app_links: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/mark.png
+    - assets/flags/
+    - assets/branding/server-fallback.jpg
+    - assets/demo/countries.json
+    - assets/brand3d/

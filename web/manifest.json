@@ -1,0 +1,23 @@
+{
+  "name": "BR Tun",
+  "short_name": "BR Tun",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#08090a",
+  "theme_color": "#08090a",
+  "description": "Локальный VPN-клиент BR Tun",
+  "icons": [
+    {
+      "src": "icons/BR-Tun-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/BR-Tun-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

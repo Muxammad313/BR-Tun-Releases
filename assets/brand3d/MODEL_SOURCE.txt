@@ -1,0 +1,2 @@
+Same model as brovpn_site_motion/assets/branding/brtun-chrome-orbit.glb. Three.js r160 and GLTFLoader: MIT, bundled locally. No remote resources or network requests.
+Rendering uses bundled Three.js/GLTFLoader under the included MIT notice. The app does not load web resources or expose local account APIs to this scene.

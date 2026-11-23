@@ -1,0 +1,25 @@
+.dart_tool/
+build/
+.flutter-plugins*
+*.iml
+.idea/
+# Keep Android project sources; machine paths and signing keys remain local.
+android/.gradle/
+android/.kotlin/
+android/app/.cxx/
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+vendor/flutter_v2ray/android/libs/*.aar
+vendor/flutter_v2ray/android/src/main/jniLibs/
+ios/
+windows/
+linux/
+macos/
+
+# Local core binaries and private runtime state
+desktop/core/
+desktop/.runtime/
+
+desktop/*.log

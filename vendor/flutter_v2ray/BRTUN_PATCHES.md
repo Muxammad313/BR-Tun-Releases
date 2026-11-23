@@ -1,0 +1,1 @@
+Based on flutter_v2ray 1.0.10 from pub.dev. Local Android fixes: explicit TUN setup, guarded service lifecycle, per-attempt owned tunnel diagnostics, bounded relay retries, foreground notification without requiring POST_NOTIFICATIONS. Upstream license retained.
