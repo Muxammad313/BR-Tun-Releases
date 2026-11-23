@@ -4,15 +4,6 @@ BR Tun — приложение для подключения по VPN-подп�
 
 > Сборки в Releases пока предварительные. Перед использованием ознакомьтесь с ограничениями выбранного выпуска.
 
-## Исходники клиента
-
-Код клиента BR Tun 0.7.4+15 опубликован под GPL‑3.0-only. В репозиторий входят интерфейс, Android-клиент и компоненты Windows/Linux. Сторонние зависимости описаны в инструкции по сборке.
-
-- [Скачать исходники ZIP](https://github.com/Muxammad313/BR-Tun-Releases/archive/refs/heads/source-0.7.4.zip)
-- [Открыть код клиента на GitHub](https://github.com/Muxammad313/BR-Tun-Releases/tree/source-0.7.4)
-- [Инструкция по сборке](https://github.com/Muxammad313/BR-Tun-Releases/blob/source-0.7.4/docs/BUILD.md)
-- [Лицензия клиента](https://github.com/Muxammad313/BR-Tun-Releases/blob/source-0.7.4/LICENSE)
-
 ## Скачать приложение
 
 Все доступные файлы находятся в [Releases](https://github.com/Muxammad313/BR-Tun-Releases/releases).
@@ -86,3 +77,12 @@ BR Tun может использовать совместимую подписк
 Если к выпуску приложен `SHA256SUMS.txt`, сравните контрольную сумму скачанного файла с указанной в нём. Загружайте сборки только из этого репозитория или официального источника BroVPN.
 
 Приложение использует сторонние компоненты, включая Flutter, Xray-core и sing-box. Доступные ядра зависят от платформы. Уведомления об авторах и лицензиях включаются в сборки. Настройки и секреты серверной части в этом репозитории не публикуются.
+
+## Исходники клиента
+
+Код клиента BR Tun 0.7.4+15 опубликован под GPL‑3.0-only. В репозиторий входят интерфейс, Android-клиент и компоненты Windows/Linux. Сторонние зависимости описаны в инструкции по сборке.
+
+- [Скачать исходники ZIP](https://github.com/Muxammad313/BR-Tun-Releases/archive/refs/heads/source-0.7.4.zip)
+- [Открыть код клиента на GitHub](https://github.com/Muxammad313/BR-Tun-Releases/tree/source-0.7.4)
+- [Инструкция по сборке](https://github.com/Muxammad313/BR-Tun-Releases/blob/source-0.7.4/docs/BUILD.md)
+- [Лицензия клиента](https://github.com/Muxammad313/BR-Tun-Releases/blob/source-0.7.4/LICENSE)
