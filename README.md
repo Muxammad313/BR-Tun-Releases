@@ -18,9 +18,9 @@ BR Tun — приложение для подключения по VPN-подп�
 
 ## Как выглядит приложение
 
-<img src="https://raw.githubusercontent.com/Muxammad313/BR-Tun-Releases/source-0.7.4/docs/screenshots/android-home-demo.png" width="300" alt="Главный экран BR Tun с демонстрационными серверами">
+<img src="https://raw.githubusercontent.com/Muxammad313/BR-Tun-Releases/source-0.7.4/docs/screenshots/android-home-demo.png" width="235" alt="Главный экран BR Tun с демонстрационными серверами"> <img src="docs/screenshots/android-configs-demo.png" width="235" alt="Конфигурации и задержка серверов"> <img src="docs/screenshots/android-settings-demo.png" width="235" alt="Настройки внешнего вида">
 
-На скриншоте показаны выбор сервера и задержка соединения. **[Открыть исходный код клиента](https://github.com/Muxammad313/BR-Tun-Releases/tree/source-0.7.4)** можно сразу в браузере.
+Главный экран, конфигурации серверов и настройки. На скриншотах демонстрационные данные. **[Открыть исходный код клиента](https://github.com/Muxammad313/BR-Tun-Releases/tree/source-0.7.4)** можно сразу в браузере.
 
 ## Что умеет BR Tun
 
